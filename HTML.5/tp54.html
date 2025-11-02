@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscription Formation</title>
+</head>
+<body>
+<form>
+  <fieldset>
+    <legend>Informations personnelles</legend>
+    <table>
+      <tr>
+        <td>Nom complet :</td>
+        <td><input type="text" name="nom"></td>
+      </tr>
+      <tr>
+        <td>Email :</td>
+        <td><input type="email" name="email"></td>
+      </tr>
+      <tr>
+        <td>Téléphone :</td>
+        <td><input type="tel" name="tel" value="+212123456789"></td>
+      </tr>
+    </table>
+  </fieldset>
+
+  <br>
+  <fieldset>
+    <legend>Choix du cours</legend>
+    <table>
+      <tr>
+        <td>Cours :</td>
+        <td>
+          <select name="cours">
+            <option>--Choisir un cours--</option>
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>JavaScript</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Niveau :</td>
+        <td>
+          <input type="radio" name="niveau" value="Débutant"> Débutant
+          <input type="radio" name="niveau" value="Intermédiaire"> Intermédiaire
+          <input type="radio" name="niveau" value="Avancé"> Avancé
+        </td>
+      </tr>
+    </table>
+  </fieldset>
+
+  <br>
+  <fieldset>
+    <legend>Préférences de contact</legend>
+    <table>
+      <tr>
+        <td>Moyen de contact :</td>
+        <td>
+          <input type="checkbox" name="contact" value="email"> Email
+          <input type="checkbox" name="contact" value="téléphone"> Téléphone
+          <input type="checkbox" name="contact" value="sms"> SMS
+        </td>
+      </tr>
+      <tr>
+        <td>Message :</td>
+        <td><textarea name="message" rows="4" cols="40"></textarea></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td><input type="submit" value="S'inscrire"></td>
+      </tr>
+    </table>
+  </fieldset>
+</form>
+</body>
+</html>

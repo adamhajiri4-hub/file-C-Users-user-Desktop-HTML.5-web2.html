@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+    <table>
+      <tr>
+        <td><label for="nom">Nom complet :</label></td>
+        <td><input type="text" id="nom" name="nom" required></td>
+      </tr>
+  
+      <tr>
+        <td><label for="email">Email :</label></td>
+        <td><input type="email" id="email" name="email" required></td>
+      </tr>
+  
+      <tr>
+        <td><label for="telephone">Téléphone :</label></td>
+        <td><input type="tel" id="telephone" name="telephone" 
+                   pattern="^\+212\d{9}$" placeholder="+212123456789"></td>
+      </tr>
+  
+      <tr>
+        <td><label for="sujet">Sujet :</label></td>
+        <td><input type="text" id="sujet" name="sujet" required></td>
+      </tr>
+  
+      <tr>
+        <td><label for="message">Message :</label></td>
+        <td><textarea id="message" name="message" minlength="10" required></textarea></td>
+      </tr>
+  
+      <tr>
+        <td colspan="2">
+          <input type="checkbox" id="confidentialite" name="confidentialite" required>
+          <label for="confidentialite">J’accepte la politique de confidentialité</label>
+        </td>
+      </tr>
+  
+      <tr>
+        <td colspan="2" style="text-align: center;">
+          <button type="submit">Envoyer</button>
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
